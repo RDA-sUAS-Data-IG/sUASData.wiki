@@ -5,7 +5,7 @@
     - Always back up all data to at least 2 separate locations
         * If more than two locations are being used to save data, it is also good practice to have an easily-accessible document to track what device holds which projects for quick reference
     - Store data in the file format Client/Company --> Project --> Location of Flight --> Date
-        * This depends on your application and purpose for the data and who the end user is. Project can be replaced with purpose (e.g. "Crop Monitoring" or "Utility Inspection") or Client/Company can be negated if the there are not multiple projects for one client. Naming conventions are dependent on who the operation is for, what the data is being used for, and what other kinds of data are being saved in the same location.
+        * This depends on your application and purpose for the data and who the end user is. Project can be replaced with purpose (e.g. "Crop Monitoring" or "Utility Inspection") or Client/Company can be negated if the there are not multiple projects for one client. (See [File Organization of Spectral Data](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/5))
         * Storage needs to make sense so that someone not directly related to the data management process can go select a specific data set
         * Typical date convention: Year.Month.Day. This is the easiest way to locate data that is being compared over a period of time, or where the end user know the date in which the operation was flown
     - Keep all "raw" imagery 
