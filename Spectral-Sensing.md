@@ -25,7 +25,8 @@
             - Metadata should be arranged in a way that makes sense for the project. If the main goal of a dataset is to compare outputs of different altitudes then move the atltitude in the front of the name, or put it last, so that it can be quickly spotted.
      - When working with photogrammetric processing software (in which you cannot just 'undo' mistakes), save new files along the way with a descriptor at the end
         * Example: 2017.06.21 Pix4dDataset Before Refinement
-        * Once desired outputs are exported these files can easily be deleted using the end descriptor to save space     
+        * Once desired outputs are exported these files can easily be deleted using the end descriptor to save space
+        * See [Data Processing Software for Spectral Sensing](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/7) for discussion on data processing software
 * Outline of suggested file format naming:
     - Project/Customer
       * Platform
