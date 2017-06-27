@@ -17,6 +17,7 @@
         * Location
         * Pertinent weather information (anything that will affect the data output-- clouds, excessive wind, etc...)
            - This may not be necessary if this kind of metadata is already being saved in conjunction with the data collected
+        * See [UAS Metadata for Spectral Sensing](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/6)
     - Use metadata information to name exports of data to efficiently describe the data set
         * Year.Month.Day, location, platform, sensor, altitude, additional descriptor(s)
             - For example, an exported orthomosiac would have the name: *2017.06.21 FarmLocation S1000 RedEdgeNIR 400ft Windy*
