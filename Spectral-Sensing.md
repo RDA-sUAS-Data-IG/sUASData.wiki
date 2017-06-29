@@ -5,7 +5,7 @@
     - Always back up all data to at least 2 separate locations
         * If more than two locations are being used to save data, it is also good practice to have an easily-accessible document to track what device holds which projects for quick reference
     - Store data in the file format Client/Company --> Project --> Location of Flight --> Date
-        * This depends on your application and purpose for the data and who the end user is. Project can be replaced with purpose (e.g. "Crop Monitoring" or "Utility Inspection") or Client/Company can be negated if the there are not multiple projects for one client. (See [File Organization of Spectral Data](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/5) for more discussion)
+        * This depends on your application and purpose for the data and who the end user is. Project can be replaced with purpose (e.g. "Crop Monitoring" or "Utility Inspection") or Client/Company can be negated if the there are not multiple projects for one client. (See [File Organization](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/5) for more discussion)
         * Storage needs to make sense so that someone not directly related to the data management process can go select a specific data set
         * Typical date convention: Year.Month.Day. This is the easiest way to locate data that is being compared over a period of time, or where the end user know the date in which the operation was flown
     - Keep all "raw" imagery 
@@ -17,7 +17,7 @@
         * Location
         * Pertinent weather information (anything that will affect the data output-- clouds, excessive wind, etc...)
            - This may not be necessary if this kind of metadata is already being saved in conjunction with the data collected
-        * See [UAS Metadata for Spectral Sensing](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/6) for more discussion
+        * See [UAS Metadata](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/6) for more discussion
     - Use metadata information to name exports of data to efficiently describe the data set
         * Year.Month.Day, location, platform, sensor, altitude, additional descriptor(s)
             - For example, an exported orthomosiac would have the name: *2017.06.21 FarmLocation S1000 RedEdgeNIR 400ft (Windy)*
@@ -26,7 +26,7 @@
      - When working with photogrammetric processing software (in which you cannot just 'undo' mistakes), save new files along the way with a descriptor at the end
         * Example: 2017.06.21 Pix4dDataset Before Refinement
         * Once desired outputs are exported these files can easily be deleted using the end descriptor to save space
-        * See [Data Processing Software for Spectral Sensing](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/7) for discussion on data processing software
+        * See [Data Processing Software](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/7) for discussion on data processing software
 
 * Outline of suggested file format naming:
     - Project/Customer
@@ -59,12 +59,13 @@
             - It is good practice to trigger the camera by distance (rather than by time), which is often determined by the GCS software based upon the mission altitude, overlap parameters, and sensor 
                 * This is mostly because, even though you can control the speed of your mission, sometimes the UAV can be impacted by the wind, or it can sit at one waypoint waiting to find its location, and that can over-saturate your data set
             - Ensure to save the flight plan under a naming convention that will easily distinguish between other flight operations (Include flight location, sensor type, altitude, etc.)
-            - See _Sensor Triggering_ for more discussion over selecting overlap/sidelap and triggering practices
+            - See [Sensor Triggering Settings](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/8) for more discussion over selecting overlap/sidelap and triggering practices
         * Determine the plan for geotagging
             - If Ground Control Points (GCPs) will be used, use Google Earth to determine where they will be placed
                 * Good practice is to space them evenly about 150-200 meters apart and ensuring that they are not all in a straight line
                 * Drop pins roughly where the GCPs should be located, and use the measuring tool to space them approximately 150 meters apart
                 * Screenshot the image created and give to the flight crew that will be placing them during the mission as a guide 
+            - See [Georeferencing Data](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/9) for more discussion on other ways to georeferencing data sets
         * Clear SD cards (or other data storage devices) that will be used
         * Determine what sensor/platform is most appropriate for the mission requirements and field size
             - Make sure no major software/hardware changes have been made without a test flight before operations
@@ -75,7 +76,7 @@
             - Creating and following checklists are a good way to make sure nothing is forgotten
 
 * Tips for conducting flight operations:
-    * Workflow for GCP collection (this process can vary depending on field size and personal preference, see _GCP Collection_ for more discussion):
+    * Workflow for GCP collection (this process can vary depending on location size and personal preference, see [GCP Collection](https://github.com/RDA-sUAS-Data-IG/sUASData/issues/10) for more discussion):
         - Set up surveying equipment
             * Other tasks can be done while waiting for the survey equipment to find its exact location, such as calibrating the sensor or setting up the aircraft
         - Once the surveying equipment is ready, start placing GCPs and tagging them immediately after they are placed
